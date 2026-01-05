@@ -1,0 +1,564 @@
+allow one function call
+call function with custom context
+check if object instance of class
+design parking system
+design twitter
+event emitter
+create hello world function
+curry
+function composition
+debounce
+differences between two objects
+array prototype last
+array with elements not equal to average of neighbors
+array wrapper
+check if move is legal
+chunk array
+concatenation of array
+find pivot index
+find the difference of two arrays
+find the highest altitude
+flatten deeply nested array
+increasing triplet subsequence
+maximum subarray min product
+next permutation
+non decreasing array
+plus one
+product of array except self
+replace elements with greatest element on right side
+set matrix zeroes
+shift 2d grid
+sign of the product of an array
+summary ranges
+can place flowers
+find the first circular tour that visits all petrol pumps
+maximum subarray
+maximum sum circular subarray
+array of objects to matrix
+majority element
+array reduce transformation
+rotate array
+apply transform over each element in array
+design circular queue
+sleep
+promise pool
+promise time limit
+combination sum
+combination sum ii
+combination sum iii
+combinations
+subset sum problem
+subsets
+subsets ii
+matchsticks to square
+n queens
+n queens ii
+palindrome partitioning
+partition to k equal sum subsets
+permutation sequence
+permutations
+permutations ii
+sudoku solver
+generate parentheses
+letter combinations of a phone number
+restore ip addresses
+stickers to spell word
+word search
+maximum length of a concatenated string with unique characters
+word search ii
+jump game vii
+swim in rising water
+walls and gates
+shortest bridge
+jump game ii
+check whether a given graph is bipartite or not
+bus routes
+cheapest flights within k stops
+clone graph
+is graph bipartite
+largest color value in a directed graph
+minimum number of vertices to reach all nodes
+shortest path with alternating colors
+snake and ladder problem
+snakes and ladders
+word ladder
+nearest exit from entrance in maze
+shortest path in binary matrix
+water and jug problem
+as far from land as possible
+open the lock
+rotting oranges
+minimum genetic mutation
+all nodes distance k in binary tree
+binary tree level order traversal
+binary tree zigzag level order traversal
+average of levels in binary tree
+binary tree right side view
+check completeness of a binary tree
+find bottom left tree value
+find closest node to given two nodes
+maximum level sum of a binary tree
+maximum width of binary tree
+minimum depth of binary tree
+print right view of a binary tree
+pow(x, n)
+powx n
+binary search
+find first and last position of element in sorted array
+find peak element
+find k closest elements
+find minimum in rotated sorted array
+search a 2d matrix
+search in rotated sorted array
+search insert position
+single element in a sorted array
+smallest number in infinite set
+guess number higher or lower
+koko eating bananas
+minimize maximum of array
+sqrt(x)
+sqrtx
+search in a binary search tree
+convert sorted array to binary search tree
+split array largest sum
+capacity to ship packages within d days
+trim a binary search tree
+kth smallest element in a bst
+lowest common ancestor of bst
+counting bits
+missing number
+single number
+single number ii
+bitwise and of numbers range
+hamming distance
+minimum flips to make a or b equal to c
+number of 1 bits
+power of two
+reverse bits
+sum of two integers
+find xor of all subsets of a set
+solving questions with brainpower
+lfu cache
+lru cache
+surrounded regions
+topological sorting
+validate binary search tree
+bridges in a graph
+detect cycle in a directed graph
+evaluate division
+find eventual safe states
+keys and rooms
+number of connected components in an undirected graph
+number of provinces
+possible bipartition
+reconstruct itinerary
+remove max number of edges to keep graph fully traversable
+flood fill
+flood fill algorithm
+count sub islands
+find size of the largest region in boolean matrix
+island perimeter
+max area of island
+number of closed islands
+number of enclaves
+number of islands
+pacific atlantic water flow
+longest increasing path in a matrix
+strongly connected components
+reorder routes to make all paths lead to the city zero
+convert bst to greater tree
+balanced binary tree
+check if two trees have same structure
+count good nodes in binary tree
+binary tree maximum path sum
+diameter of binary tree
+leaf-similar trees
+longest zigzag path in a binary tree
+maximum depth of binary tree
+minimum absolute difference in bst
+minimum distance between bst nodes
+minimum time to collect all apples in a tree
+path sum
+path sum iii
+sum root to leaf numbers
+symmetric tree
+time needed to inform all employees
+graph valid tree
+minimum fuel cost to report to the capital
+minimum score of a path between two cities
+network delay time
+design browser history
+cache with time limit
+0/1 knapsack problem
+best time to buy and sell stock
+best time to buy and sell stock ii
+best time to buy and sell stock iii
+best time to buy and sell stock iv
+best time to buy and sell stock with cooldown
+best time to buy and sell stock with transaction fee
+burst balloons
+climbing stairs
+coin change
+coin change ii
+combination sum iv
+count number of ways to cover a distance
+count ways to reach the n'th stair
+delete and earn
+find maximum possible stolen value from houses
+generate fibonacci sequence
+house robber
+house robber ii
+maximal square
+maximize score after n operations
+maximum value of k coins from piles
+min cost climbing stairs
+minimum cost for tickets
+pascals triangle
+range sum query 2d immutable
+uncrossed lines
+count vowels permutation
+cutting a rod
+decode ways
+dice throw
+egg dropping puzzle
+integer break
+interleaving string
+last stone weight ii
+matrix chain multiplication
+maximum alternating subsequence sum
+maximum product cutting
+maximum subsequence score
+minimum cost to cut a stick
+minimum number of days to eat n oranges
+n th tribonacci number
+new 21 game
+number of subsequences that satisfy the given sum condition
+number of ways to rearrange sticks with k sticks visible
+ones and zeroes
+optimal partition of string
+paint fence
+paint house
+partition equal subset sum
+perfect squares
+profitable schemes
+stone game
+stone game ii
+stone game iii
+triangle
+unique binary search trees
+unique paths
+unique paths ii
+unique paths in a grid with obstacles
+grid game
+number of good paths
+minimum path sum
+count possible decodings of a given digit sequence
+count ways to build good strings
+distinct subsequences
+edit distance
+longest common subsequence
+longest palindromic subsequence
+longest palindromic substring
+maximum product of the length of two palindromic subsequences
+unique length 3 palindromic subsequences
+word break
+word break ii
+word break problem
+longest increasing subsequence
+number of longest increasing subsequence
+course schedule iv
+domino and tromino tiling
+find the factorial of a large number
+best team with no conflicts
+number of ways to form a target string given a dictionary
+palindromic substrings
+regular expression matching
+house robber iii
+filter elements from array
+design underground system
+candy
+gas station
+detonate the maximum bombs
+jump game
+two city scheduling
+partition labels
+task scheduler
+total cost to hire k workers
+eliminate maximum number of monsters
+ipo
+longest happy string
+counter
+counter ii
+find all numbers disappeared in an array
+frequency of the most frequent element
+max number of k-sum pairs
+brick wall
+design hashmap
+encode and decode tinyurl
+equal row and column pairs
+unique number of occurrences
+copy list with random pointer
+encode and decode strings
+first unique character in a string
+isomorphic strings
+ransom note
+word pattern
+insert delete getrandom o(1)
+insert delete getrandom o1
+time based key value store
+top k frequent elements
+top k frequent words
+number of zero filled subarrays
+subarray sum equals k
+contains duplicate ii
+find all anagrams in a string
+group anagrams
+print all anagrams together
+valid anagram
+repeated dna sequences
+find duplicate subtrees
+contains duplicate
+find duplicates
+find the duplicate number
+first missing positive
+intersection of two arrays
+longest consecutive sequence
+design hashset
+valid sudoku
+unique email addresses
+detect squares
+find median from data stream
+seat reservation manager
+last stone weight
+reorganize string
+merge k sorted lists
+find k pairs with smallest sums
+k closest points to origin
+kth largest element in an array
+kth largest element in a stream
+delete last occurrence of an item from linked list
+delete the middle node of a linked list
+design linked list
+remove linked list elements
+reorder list
+reverse a linked list
+reverse linked list
+reverse linked list (both iterative & recursive)
+reverse linked list ii
+reverse nodes in k group
+reverse nodes in k-group
+rotate list
+swap nodes in pairs
+swapping nodes in a linked list
+reverse integer
+ugly number
+greatest common divisor of strings
+multiply strings
+add 1 to a number represented as linked list
+add two numbers
+add binary
+count odd numbers in an interval range
+factorial trailing zeroes
+add to array form of integer
+valid perfect square
+arranging coins
+max points on a line
+happy number
+integer to roman
+palindrome number
+program to find the transpose of a matrix
+matrix diagonal sum
+rotate image
+spiral matrix
+spiral matrix ii
+memoize
+sort list
+connect n ropes with minimum cost
+min cost to connect all points
+continuous subarray sum
+range sum query immutable
+single threaded cpu
+implement stack using queues
+dota2 senate
+number of recent calls
+shuffle the array
+throttle
+json deep equal
+nested array generator
+k-th symbol in grammar
+all possible full binary trees
+find unique binary string
+game of life
+process tasks using servers
+robot bounded in circle
+fruit into baskets
+longest subarray of 1's after deleting one element
+longest turbulent subarray
+max consecutive ones iii
+maximum average subarray i
+maximum number of balloons
+maximum points you can obtain from cards
+minimum size subarray sum
+number of sub arrays of size k and average greater than or equal to threshold
+check if a string contains all binary codes of size k
+substring with concatenation of all words
+longest substring without repeating characters
+maximum number of removable characters
+maximum number of vowels in a substring of given length
+minimum window substring
+permutation in string
+smallest window in a string containing all characters of other string
+sliding window maximum
+longest repeating character replacement
+h-index
+wiggle sort
+car fleet
+find the kth largest integer in the array
+group by
+kids with the greatest number of candies
+largest number
+largest triplet product in a stream
+meeting rooms
+merge intervals
+minimize deviation in array
+minimum difference between highest and lowest of k scores
+remove covered intervals
+sort an array
+sort colors
+check whether two strings are anagram of each other
+find missing observations
+data stream as disjoint intervals
+hand of straights
+insert interval
+median of two sorted arrays
+minimum number of arrows to burst balloons
+maximum profit in job scheduling
+maximum performance of a team
+number of pairs of interchangeable rectangles
+meeting rooms ii
+non overlapping intervals
+minimum interval to include each query
+insertion sort list
+car pooling
+132 pattern
+find the longest valid obstacle course at each position
+maximal rectangle
+asteroid collision
+baseball game
+basic calculator
+check if given parentheses expression is balanced or not
+convert infix expression to postfix expression
+decode string
+delete middle element of a stack
+evaluate reverse polish notation
+implement queue using stacks
+largest rectangle in histogram
+minimum number of swaps to make the string balanced
+online stock span
+simplify path
+valid parentheses
+valid parenthesis string
+validate stack sequences
+length of the longest valid substring
+min stack
+daily temperatures
+next greater element
+next greater element i
+the celebrity problem
+remove k digits
+maximum frequency stack
+remove all adjacent duplicates in string ii
+removing stars from a string
+longest valid parentheses
+convert object to json string
+find the index of the first occurrence in a string
+flip string to monotone increasing
+length of last word
+merge strings alternately
+minimum number of flips to make the binary string alternating
+naming a company
+reverse string
+reverse words in a string
+roman to integer
+sentence palindrome
+splitting a string into descending consecutive values
+string to integer (atoi)
+text justification
+zigzag conversion
+determine if two strings are close
+alien dictionary
+course schedule
+course schedule ii
+verifying an alien dictionary
+construct binary tree from inorder and postorder traversal
+construct binary tree from preorder and inorder traversal
+construct quad tree
+insert into a binary search tree
+delete node in a bst
+operations on tree
+binary search tree iterator
+binary tree inorder traversal (left, root, right)
+binary tree postorder traversal (left, right, root)
+binary tree preorder traversal (root, left, right)
+check mirror in n-ary tree
+construct string from binary tree
+count complete tree nodes
+flip equivalent binary trees
+invert binary tree
+invert/flip binary tree
+lowest common ancestor of a binary search tree
+lowest common ancestor of a binary tree
+merge two binary trees
+populating next right pointers in each node
+populating next right pointers in each node ii
+same tree
+subtree of another tree
+flatten binary tree to linked list
+split bst
+serialize and deserialize binary tree
+longest common prefix
+add and search word
+design add and search words data structure
+implement trie (prefix tree)
+implement trie prefix tree
+concatenated words
+search suggestions system
+3sum
+4sum
+check if pair with the given sum exists in array
+merge sorted array
+merge triplets to form target triplet
+squares of a sorted array
+container with most water
+move zeroes
+push dominoes
+remove duplicates from sorted array
+remove duplicates from sorted array ii
+remove element
+trapping rain water
+two sum ii - input array is sorted
+detect cycle in a linked list
+find the middle of a given linked list
+intersection of two linked lists
+maximum twin sum of a linked list
+merge two sorted lists
+middle of the linked list
+odd even linked list
+partition list
+remove duplicates from sorted list
+remove duplicates from sorted list ii
+remove nth node from end of list
+linked list cycle
+linked list cycle ii
+palindrome linked list
+reverse vowels of a string
+string compression
+valid palindrome
+is subsequence
+boats to save people
+target sum
+two sum
+chocolate distribution problem
+successful pairs of spells and potions
+accounts merge
+redundant connection
